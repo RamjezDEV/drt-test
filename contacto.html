@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Tu Marca</title>
+  <meta name="description" content="Agenda tu recorrido y déjanos tus datos para iniciar una conversación.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@300;400;500;600;700&family=Oswald:wght@300;400;500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main>
+    <section class="page-hero" data-photo="intro">
+      <div class="page-hero__inner">
+        <div class="page-hero__eyebrow" data-bind="brand.tagline">VIVE DIFERENTE</div>
+        <h1>CONTACTO</h1>
+        <p>Déjanos tus datos para iniciar una conversación y agenda tu recorrido personalizado.</p>
+      </div>
+    </section>
+
+    <section class="page-section band" id="formulario">
+      <div class="contact-layout">
+        <div class="contact-info">
+          <h2>Ubicación y <span class="accent">Contacto</span></h2>
+          <p data-bind="contact.address">Blvd. Principal 123, Col. Tu Colonia, C.P. 00000, Tu Ciudad.</p>
+          <ul>
+            <li>Correo: <a href="mailto:hola@tumarca.com" data-bind="contact.email">hola@tumarca.com</a></li>
+            <li>Ventas: <a href="tel:+525500000000" data-bind="contact.phoneLabel">(55) 0000 0000</a></li>
+            <li>WhatsApp: <a href="https://wa.me/525500000000" target="_blank" rel="noopener" data-bind="contact.whatsappLabel">55 0000 0000</a></li>
+            <li>Oficina: <a href="tel:+525500000001" data-bind="contact.officePhoneLabel">(55) 0000 0001</a></li>
+          </ul>
+          <div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap">
+            <a class="btn btn--roboto" data-maps-link target="_blank" rel="noopener">Google Maps</a>
+            <a class="btn btn--roboto" data-waze-link target="_blank" rel="noopener">Waze</a>
+          </div>
+          <iframe class="hub-layout__map" data-map title="Ubicación" style="margin-top:24px;height:320px" loading="lazy"></iframe>
+        </div>
+        <div class="contact-form-box">
+          <h4 style="font-family:var(--oswald);font-size:22px;font-weight:400;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px">Déjanos tus datos para iniciar una conversación</h4>
+          <div data-form></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" id="aviso">
+      <div class="container" style="max-width:820px">
+        <h2 class="section-title" style="text-align:center;margin-bottom:24px"><span class="accent">Aviso</span> de Privacidad</h2>
+        <p class="page-intro" style="text-align:left">La información que nos proporcionas a través de este sitio se utiliza únicamente para atender tus solicitudes de información y agendar recorridos. Para conocer el aviso de privacidad completo de tu empresa, sustituye este texto desde el archivo <code>contacto.html</code>.</p>
+      </div>
+    </section>
+  </main>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

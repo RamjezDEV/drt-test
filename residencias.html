@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Residencias de Lujo en Venta | Tu Marca</title>
+  <meta name="description" content="Venta de departamentos de lujo con arquitectura de vanguardia, amenidades excepcionales y ubicaciones privilegiadas.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@300;400;500;600;700&family=Oswald:wght@300;400;500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main>
+    <section class="page-hero" data-photo="hero">
+      <div class="page-hero__inner">
+        <div class="page-hero__eyebrow" data-bind="brand.tagline">VIVE DIFERENTE</div>
+        <h1>DEPARTAMENTOS DE LUJO EN VENTA</h1>
+        <p>Contamos con los mejores desarrollos residenciales, diseñados con increíbles amenidades para ofrecer una calidad de vida inigualable.</p>
+        <a class="btn" href="contacto.html#formulario">Agenda tu recorrido</a>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="card-grid" style="margin-bottom:50px">
+          <div><h3 class="section-title" style="font-size:22px;letter-spacing:5px">Exclusividad Residencial</h3><p class="page-intro" style="text-align:left;margin:12px 0 0">Arquitectura contemporánea, acabados de primer nivel y espacios pensados para tu bienestar.</p></div>
+          <div><h3 class="section-title" style="font-size:22px;letter-spacing:5px">Ubicaciones Privilegiadas</h3><p class="page-intro" style="text-align:left;margin:12px 0 0">Conectividad con las principales zonas de la ciudad sin renunciar a la tranquilidad.</p></div>
+          <div><h3 class="section-title" style="font-size:22px;letter-spacing:5px">Seguridad y Tranquilidad</h3><p class="page-intro" style="text-align:left;margin:12px 0 0">Accesos controlados y vigilancia 24/7 para vivir con total tranquilidad.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <div data-render="dev-cards-1"></div>
+    <div data-render="dev-cards-2"></div>
+    <div data-render="dev-cards-3"></div>
+
+    <section class="page-section band">
+      <div class="container">
+        <div class="page-section__title"><h2 class="section-title">VISITA EL SHOWROOM EN<br><span class="accent">TU CENTRO DE EXPERIENCIA</span></h2></div>
+        <div class="hub-layout" style="padding-bottom:0">
+          <div class="hub-layout__form" id="formulario">
+            <h4>Déjanos tus datos para iniciar una conversación</h4>
+            <div data-form></div>
+          </div>
+          <div class="hub-layout__right">
+            <iframe class="hub-layout__map" data-map title="Ubicación" loading="lazy"></iframe>
+            <div class="hub-layout__buttons">
+              <a class="btn btn--roboto" data-maps-link target="_blank" rel="noopener">Google Maps</a>
+              <a class="btn btn--roboto" data-waze-link target="_blank" rel="noopener">Waze</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

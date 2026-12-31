@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oficinas de Lujo en Venta | Tu Marca</title>
+  <meta name="description" content="Oficinas de lujo con diseño contemporáneo, tecnología y ubicación estratégica para empresas.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@300;400;500;600;700&family=Oswald:wght@300;400;500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main>
+    <section class="page-hero" data-photo="hero">
+      <div class="page-hero__inner">
+        <div class="page-hero__eyebrow" data-bind="brand.tagline">VIVE DIFERENTE</div>
+        <h1>OFICINAS DE LUJO EN VENTA</h1>
+        <p>Espacios corporativos con diseño de vanguardia, eficiencia y una ubicación estratégica para tu empresa.</p>
+        <a class="btn" href="contacto.html#formulario">Agenda tu recorrido</a>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="page-section__title"><h2 class="section-title"><span class="accent">TORRE</span> UNO</h2></div>
+        <p class="page-intro">Venta de oficinas de lujo diseñadas para empresas que buscan un entorno seguro, moderno y conectado.</p>
+        <div class="detail-specs">
+          <div class="detail-spec"><small>Desde</small><strong>30m²</strong></div>
+          <div class="detail-spec"><small>Preventa</small><strong>Desde $3.6 mdp</strong></div>
+          <div class="detail-spec"><small>Certificación</small><strong>A+ Building</strong></div>
+        </div>
+        <div class="card-grid" style="grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:50px">
+          <div class="detail-spec"><strong>Altura entre pisos 4.5m</strong></div>
+          <div class="detail-spec"><strong>Plantas desde 1,270m²</strong></div>
+          <div class="detail-spec"><strong>Estacionamiento privado</strong></div>
+          <div class="detail-spec"><strong>Seguridad 24/7</strong></div>
+        </div>
+        <div data-render="info-cards" data-items="offices"></div>
+      </div>
+    </section>
+
+    <section class="page-section band">
+      <div class="container">
+        <div class="page-section__title"><h2 class="section-title">VISITA EL SHOWROOM EN<br><span class="accent">TU CENTRO DE EXPERIENCIA</span></h2></div>
+        <div class="hub-layout" style="padding-bottom:0">
+          <div class="hub-layout__form" id="formulario">
+            <h4>Déjanos tus datos para iniciar una conversación</h4>
+            <div data-form></div>
+          </div>
+          <div class="hub-layout__right">
+            <iframe class="hub-layout__map" data-map title="Ubicación" loading="lazy"></iframe>
+            <div class="hub-layout__buttons">
+              <a class="btn btn--roboto" data-maps-link target="_blank" rel="noopener">Google Maps</a>
+              <a class="btn btn--roboto" data-waze-link target="_blank" rel="noopener">Waze</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

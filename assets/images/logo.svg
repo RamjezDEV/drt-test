@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="50" viewBox="0 0 250 50">
+  <g fill="none" stroke="#2f3a3d" stroke-width="1.4">
+    <path d="M8 34 C14 12, 30 10, 36 30 C39 39, 28 44, 22 37 C16 30, 25 18, 38 22"/>
+    <path d="M14 38 L44 38"/>
+  </g>
+  <text x="56" y="31" font-family="Montserrat, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" letter-spacing="5" fill="#2f3a3d">TU MARCA</text>
+  <text x="57" y="43" font-family="Oswald, Helvetica, Arial, sans-serif" font-size="8" font-weight="300" letter-spacing="4.2" fill="#738797">RESIDENCIAL</text>
+</svg>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Showroom y Hub | Tu Marca</title>
+  <meta name="description" content="Conoce nuestro Showroom: un espacio innovador para vivir la experiencia de tu próximo hogar.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@300;400;500;600;700&family=Oswald:wght@300;400;500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main>
+    <section class="page-hero" data-photo="showroom">
+      <div class="page-hero__inner">
+        <div class="page-hero__eyebrow" data-bind="brand.tagline">VIVE DIFERENTE</div>
+        <h1>Showroom <span data-bind="brand.name">TU MARCA</span></h1>
+        <p>Un concepto innovador donde conocerás los mejores desarrollos y vivirás una experiencia interactiva antes de elegir.</p>
+        <a class="btn" href="contacto.html#formulario">Agenda tu recorrido</a>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="page-section__title"><h2 class="section-title"><span class="accent">Lo</span> encontrarás aquí</h2></div>
+        <p class="page-intro">Te invitamos a vivir una experiencia interactiva en donde conocerás los mejores conceptos inmobiliarios con la calidad que nos distingue.</p>
+        <div class="showroom-grid" style="padding:0">
+          <div class="showroom-grid__img"><img data-photo="showroom" src="assets/images/showroom.jpg" alt="Showroom"></div>
+          <div class="showroom-grid__text">
+            <h3 class="ghost-heading ghost-heading--showroom">Nuestro Showroom <span class="ghost">Visita</span></h3>
+            <p data-bind="copy.showroomText"></p>
+            <a class="btn" href="contacto.html#formulario">Agenda tu recorrido</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section band">
+      <div class="container">
+        <div class="page-section__title"><h2 class="section-title">Un espacio innovador para <span class="accent">nuestra comunidad</span></h2></div>
+        <div class="card-grid">
+          <div class="info-card"><div class="info-card__img" style="background-image:url('assets/images/lifestyle-1.jpg')"></div><div class="info-card__body"><h3>Atención a Colonos</h3><p>Personal altamente calificado para dar atención personalizada a las necesidades de nuestra comunidad.</p></div></div>
+          <div class="info-card"><div class="info-card__img" style="background-image:url('assets/images/lifestyle-6.jpg')"></div><div class="info-card__body"><h3>Coworking</h3><p>Un espacio moderno y equipado para trabajar, reunirse y generar nuevas ideas.</p></div></div>
+          <div class="info-card"><div class="info-card__img" style="background-image:url('assets/images/lifestyle-3.jpg')"></div><div class="info-card__body"><h3>Comunidad y Eventos</h3><p>Actividades y espacios de convivencia para disfrutar con familia y amigos.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desarrollos Residenciales de Lujo | Tu Marca</title>
+  <meta name="description" content="Vive diferente. Descubre departamentos, lotes y oficinas de lujo con amenidades excepcionales en la ubicación que eliges.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@300;400;500;600;700&family=Oswald:wght@300;400;500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-modal="auto">
+
+  <main>
+    <!-- Hero: video o foto de fondo a ancho completo, con la barra lateral superpuesta -->
+    <section class="hero-media" data-photo="hero">
+      <video class="hero-media__video" id="hero-video" autoplay loop muted playsinline style="display:none"></video>
+    </section>
+
+    <!-- Texto introductorio sobre fondo blanco -->
+    <section class="hero-intro">
+      <div class="hero-intro__left">
+        <h3 class="ghost-heading"><span data-bind="copy.introHeading">Una vida diferente</span> <span class="ghost" data-bind="copy.introGhost">Vive</span></h3>
+        <p data-bind="copy.introText">Tu Desarrollo ofrece un estilo de vida excepcional. Su ubicación es privilegiada y gracias a esta, la calidad de vida aquí es incomparable.</p>
+        <a class="btn" href="contacto.html#formulario" data-bind="copy.introButton">Agenda tu recorrido</a>
+      </div>
+      <div class="hero-intro__right">
+        <img data-photo="intro" src="assets/images/intro.jpg" alt="Vista del desarrollo">
+      </div>
+    </section>
+
+    <!-- Título del catálogo -->
+    <section class="catalog-heading">
+      <h1 class="section-title"><span class="accent" data-bind="copy.catalogTitleTop">OFICINAS, LOTES Y</span><br><span data-bind="copy.catalogTitleBottom">DEPARTAMENTOS DE LUJO</span></h1>
+    </section>
+
+    <!-- 9 desarrollos en 3 filas de 3 tarjetas de 900px -->
+    <div data-render="dev-cards-1"></div>
+    <div data-render="dev-cards-2"></div>
+    <div data-render="dev-cards-3"></div>
+
+    <!-- Bloque corporativo -->
+    <section class="about-section">
+      <div class="about-grid">
+        <div class="about-grid__left">
+          <h2 class="section-title">
+            <span data-bind="copy.aboutTitle">Tu Empresa</span><br>
+            <span data-bind="copy.aboutGhost">25 años de experiencia</span><br>
+            <span data-bind="copy.aboutTitleBottom">creando experiencias<br>residenciales de lujo</span>
+          </h2>
+        </div>
+        <div class="about-grid__right">
+          <p data-bind="copy.aboutText">Las experiencias residenciales que ofrecemos son únicas...</p>
+        </div>
+      </div>
+      <div class="about-cta"><a class="btn btn--wide" href="estilo-de-vida.html">Conoce más</a></div>
+    </section>
+
+    <!-- Slider panorámico -->
+    <div data-render="panorama"></div>
+
+    <!-- Showroom -->
+    <section class="showroom-section">
+      <div class="showroom-grid">
+        <div class="showroom-grid__img"><img data-photo="showroom" src="assets/images/showroom.jpg" alt="Showroom"></div>
+        <div class="showroom-grid__text">
+          <h3 class="ghost-heading ghost-heading--showroom"><span data-bind="copy.showroomHeading">Nuestro Showroom</span> <span class="ghost">Visita</span></h3>
+          <p data-bind="copy.showroomText">En nuestro Showroom podrás conocer todas las opciones residenciales...</p>
+          <a class="btn" href="contacto.html#formulario">Agenda tu recorrido</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Franja gris azulada: título + formulario + mapa -->
+    <section class="band" id="contacto">
+      <div class="hub-heading">
+        <h3 class="section-title"><span data-bind="copy.hubTitleTop">VISITA EL SHOWROOM EN</span><br><span data-bind="copy.hubTitleBottom">TU CENTRO DE EXPERIENCIA</span></h3>
+      </div>
+      <div class="hub-layout">
+        <div class="hub-layout__form" id="formulario">
+          <h4>Déjanos tus datos para iniciar una conversación</h4>
+          <div data-form></div>
+        </div>
+        <div class="hub-layout__right">
+          <iframe class="hub-layout__map" data-map title="Ubicación" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="hub-layout__buttons">
+            <a class="btn btn--roboto" data-maps-link target="_blank" rel="noopener">Google Maps</a>
+            <a class="btn btn--roboto" data-waze-link target="_blank" rel="noopener">Waze</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Blog -->
+    <section class="blog-cta">
+      <h3 class="section-title"><span class="accent" data-bind="copy.blogTitleTop">CONOCE TU MARCA</span><br><span data-bind="copy.blogTitleBottom">VISITA NUESTRO BLOG</span></h3>
+      <a class="btn btn--wide btn--wide-soft" href="blog.html">Ver Blog</a>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section class="faq-section">
+      <div class="container">
+        <h2 class="section-title"><span data-bind="copy.faqTitleTop">Preguntas</span> <span class="accent" data-bind="copy.faqTitleBottom">Frecuentes</span></h2>
+        <div data-render="faq"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Si configuraste un video en SITE_CONFIG.photos.heroVideo, se usa en lugar de la foto
+    (function () {
+      var v = document.getElementById('hero-video');
+      if (v && window.SITE_CONFIG && window.SITE_CONFIG.photos.heroVideo) {
+        v.src = window.SITE_CONFIG.photos.heroVideo;
+        v.style.display = 'block';
+        document.querySelector('.hero-media').style.backgroundImage = 'none';
+        v.play().catch(function () {});
+      }
+    })();
+  </script>
+</body>
+</html>
